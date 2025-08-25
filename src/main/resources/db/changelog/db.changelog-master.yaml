@@ -1,0 +1,6 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: kirill
+  - include:
+      file: db/ddl/00001_create_table.sql
